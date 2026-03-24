@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+
+# Notion DB IDs（セットアップ時に生成、プロジェクト固有）
+notion_db_ids.json
+
+# Claude Code ローカル設定（トークン含む可能性）
+.claude/settings.local.json
+
+# handoff 一時ファイル
+.agent/handoff/share_preview.md
